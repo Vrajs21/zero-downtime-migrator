@@ -1,0 +1,41 @@
+zero-downtime-migrator
+Copyright (c) 2026
+
+This project is an educational demonstration of database migration patterns
+inspired by techniques described in Stripe's engineering blog.
+
+---
+
+THIRD-PARTY NOTICES
+
+This software uses the following open-source components:
+
+1. .NET Runtime (MIT License)
+   Copyright (c) .NET Foundation and Contributors
+   https://github.com/dotnet/runtime
+
+2. ASP.NET Core (MIT License)
+   Copyright (c) .NET Foundation and Contributors
+   https://github.com/dotnet/aspnetcore
+
+3. Microsoft.Data.SqlClient (MIT License)
+   Copyright (c) Microsoft Corporation
+   https://github.com/dotnet/SqlClient
+
+4. JetBrains Mono (SIL Open Font License 1.1)
+   Copyright (c) 2020 The JetBrains Mono Project Authors
+   https://github.com/JetBrains/JetBrainsMono
+
+5. DM Sans (SIL Open Font License 1.1)
+   Copyright (c) 2014-2017 Indian Type Foundry
+   https://fonts.google.com/specimen/DM+Sans
+
+---
+
+DISCLAIMER
+
+This project is provided for educational purposes only. The migration patterns
+demonstrated here are inspired by publicly available engineering blog posts and
+do not represent any proprietary implementation. Use in production systems
+should be adapted to your specific infrastructure, compliance requirements,
+and operational constraints.
